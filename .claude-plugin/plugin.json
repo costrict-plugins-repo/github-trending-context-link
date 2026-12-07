@@ -1,0 +1,8 @@
+{
+    "name": "context-link-plugin",
+    "description": "Connect Claude to your Context Link company brain: search everything your business knows, get cited answers, and save memories back.",
+    "version": "1.3.0",
+    "author": {
+        "name": "Context Link"
+    }
+}
